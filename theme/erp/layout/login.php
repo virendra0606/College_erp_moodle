@@ -2,6 +2,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 global $PAGE, $OUTPUT;
+echo $OUTPUT->doctype();
 
 $collegename = (string)($PAGE->theme->settings->collegename ?? 'College ERP');
 $erpurl = rtrim((string)($PAGE->theme->settings->erpurl ?? ''), '/');
@@ -17,7 +18,7 @@ $templatecontext = [
     'maincontent' => $maincontent,
 ];
 
-echo $OUTPUT->doctype();
+
 
 echo $OUTPUT->render_from_template(
     'theme_erp/layout_login',

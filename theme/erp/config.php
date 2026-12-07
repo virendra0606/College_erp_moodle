@@ -9,7 +9,8 @@ $THEME->sheets   = [];
 $THEME->scss = function ($theme) {
     return theme_erp_get_main_scss_content($theme);
 };
-$THEME->prescsscallback   = 'theme_erp_get_pre_scss';
+
+$THEME->prescsscallback = 'theme_erp_get_pre_scss';
 $THEME->extrascsscallback = 'theme_erp_get_extra_scss';
 
 // layout 'file' path is relative to theme root — must include subfolder.

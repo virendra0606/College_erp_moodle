@@ -5,11 +5,10 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-global $PAGE, $USER, $OUTPUT, $SITE;
+global $PAGE, $USER, $OUTPUT, $SITE,$CFG;
+echo $OUTPUT->doctype();
 require_once($CFG->libdir . '/adminlib.php');
 require_once($CFG->dirroot . '/course/lib.php');
-echo $OUTPUT->doctype();
-
 
 // --------------------------------------------------
 // Theme settings.

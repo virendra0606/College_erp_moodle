@@ -1,6 +1,9 @@
 
 <?php
 defined('MOODLE_INTERNAL') || die();
+global $OUTPUT, $SITE;
+
+echo $OUTPUT->doctype();
 
 $templatecontext = [
     'output'            => $OUTPUT,

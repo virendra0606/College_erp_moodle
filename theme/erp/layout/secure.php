@@ -1,5 +1,7 @@
 <?php
 defined('MOODLE_INTERNAL') || die();
+global $PAGE, $OUTPUT;
+echo $OUTPUT->doctype();
 
 $collegename = (string)($PAGE->theme->settings->collegename ?? 'College ERP');
 
